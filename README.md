@@ -1,0 +1,1 @@
+I recently worked on an Oral Cancer Detection project using deep learning and Grad-CAM, where I focused on medical image analysis and model interpretability. I also wrote a conference paper based on this work.”
